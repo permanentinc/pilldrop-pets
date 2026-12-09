@@ -41,9 +41,9 @@
       "type": "background-image",
       "settings": {
         "image": "shopify:\/\/shop_images\/banner_slim.jpg",
-        "heading": "Fast & Free delivery*",
+        "heading": "Fast nationwide delivery",
         "heading_size": "h2",
-        "text": "<p><strong>With PillDrop Pets, you will enjoy FREE delivery* on all orders over $50.<\/strong><\/p>",
+        "text": "<p><strong>With PillDrop Pets, your pet's medication is delivered fast, right to your door, anywhere in the country.<\/strong><\/p>",
         "button_label": "Shop now",
         "button_link": "shopify:\/\/collections\/all"
       }
